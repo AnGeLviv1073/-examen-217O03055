@@ -60,3 +60,26 @@ docker compose up -d web2
 - Git
 - GitHub
 - Visual Studio Code
+
+## Visualización
+
+Para el análisis de datos se utilizó Microsoft Power BI Desktop,
+herramienta perteneciente al ecosistema de Microsoft Power Platform.
+
+El dashboard analiza las ventas, clientes y pedidos correspondientes
+al periodo de enero a junio.
+
+### Indicadores obtenidos
+
+- Ventas totales: $958,000.
+- Promedio mensual de pedidos: 671.67.
+- Mes con mayores ventas: junio, con $210,000.
+
+### Archivos de visualización
+
+- visualizacion/ventas.csv
+- visualizacion/dashboard.pbix
+- visualizacion/dashboard.pdf
+
+El dashboard incluye una gráfica de líneas de ventas por mes
+y una gráfica de barras de clientes por mes.
