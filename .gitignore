@@ -1,0 +1,12 @@
+# Evidencias del examen
+evidencias/
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Archivos de entorno
+.env
+
+# Repositorio de respaldo independiente
+respaldo-eliminar/
